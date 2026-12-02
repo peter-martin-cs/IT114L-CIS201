@@ -1,3 +1,4 @@
 # IT114L-CIS201
-Peter Martin Pactoranan
-Hello! Please read this section first.
+#Peter Martin Pactoranan 
+
+Good day everyone!
